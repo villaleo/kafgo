@@ -1,0 +1,2 @@
+debug: false
+buildpack: go-1.25
